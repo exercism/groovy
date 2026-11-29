@@ -16,7 +16,7 @@
     "highlightjs_language": "groovy"
   },
   "test_runner": {
-    "average_run_time": 17
+    "average_run_time": 9
   },
   "files": {
     "solution": [
